@@ -1,0 +1,239 @@
+*,
+::before,
+::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global css */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bg-green {
+    background-color: rgb(223 246 245);
+    height: 42vh;
+}
+
+
+/* Btn style */
+.btn-green {
+    background-color: rgb(37 187 184);
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+        background-color: rgb(29 146 144);
+    }
+}
+
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+
+        span {
+            color: rgb(37 187 184);
+        }
+    }
+
+    .nav-links {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        li {
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+
+            &:hover {
+                color: rgb(37 187 184);
+            }
+        }
+    }
+}
+
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin: 49px 0;
+
+    p {
+        width: 50%;
+        margin: 10px auto 0;
+    }
+}
+
+
+/*contact-form*/
+.card-contact-form {
+    background-color: #fff;
+    min-height: 300px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin-top: -75px;
+    padding: 10px;
+    display: flex;
+
+    .contact-info {
+        position: relative;
+        width: 35%;
+        background-color: rgb(0 184 176);
+        border-radius: 10px;
+        padding: 30px;
+        color: #fff;
+        overflow: hidden;
+
+        .info-text {
+            margin: 15px 0 40px;
+            line-height: 25px;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .bulle {
+            height: 150px;
+            width: 150px;
+            background-color: #fff;
+            position: absolute;
+            border-radius: 50%;
+            bottom: -8%;
+            right: -8%;
+            background-color: #ffffff46;
+        }
+
+
+    }
+
+    .row {
+        display: flex;
+        gap: 40px;
+    }
+
+
+    input[type=text],
+    input[type=email],
+    textarea {
+        border: none;
+        border-bottom: 2px solid rgba(33, 46, 50, 0.08);
+        padding: 10px 6px;
+        font-size: 15px;
+        outline: none;
+        width: 100%;
+        transition: border-color 0.3s ease;
+    }
+
+    /* Quand le curseur passe dessus */
+    input:hover,
+    textarea:hover {
+        border-bottom-color: #00b3ad;
+        /* couleur au hover */
+    }
+
+    textarea {
+        resize: none;
+        height: 70px 0px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 50px;
+    }
+
+    .send-btn {
+        background-color: rgb(37 187 184);
+        color: #fff;
+        padding: 12px 18px;
+        border: none;
+        border-radius: 5px;
+    }
+}
+
+.site-footer {
+    display: flex;
+    gap: 39vh;
+    align-items: center;
+    padding: 20px 40px;
+
+}
+
+.footer-left .logo {
+    font-size: 24px;
+
+}
+
+.logo-up {
+    color: #00c2c2;
+
+}
+
+.footer-center a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-right a {
+    margin-left: 12px;
+    color: #00c2c2;
+
+    font-size: 18px;
+}
+
+.footer-right a:hover {
+    opacity: 0.7;
+}
+
+.footer-contact-info {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 0 20px;
+}
+
+.footer-container {
+    display: flex;
+    align-content: center;
+    padding: 20px 0;
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 1200px;
+}
